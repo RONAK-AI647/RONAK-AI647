@@ -12,11 +12,16 @@ I have merged 60+ pull requests across open-source repositories, including the p
 - <img src="https://github.com/langchain-ai.png?size=32" width="20" height="20" alt=""> [LangChain Google](https://github.com/langchain-ai/langchain-google/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Vertex AI, tool-calling, embeddings, vector stores, and API reliability improvements.
 - <img src="https://github.com/kubeedge.png?size=32" width="20" height="20" alt=""> [KubeEdge IANVS](https://github.com/kubeedge/ianvs/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — embodied-intelligence benchmarking for industrial manufacturing and edge AI.
 - <img src="https://github.com/Whisper-AI-App.png?size=32" width="20" height="20" alt=""> [Whisper AI App](https://github.com/Whisper-AI-App/app/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — developer documentation and emulator setup improvements.
-- <img src="https://github.com/learningequality.png?size=32" width="20" height="20" alt=""> [Learning Equality / Colibri Design System](https://github.com/learningequality/colibri-design-system/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — reusable, accessible design-system components for education technology.
+- <img src="https://github.com/learningequality.png?size=32" width="20" height="20" alt=""> [Learning Equality / Kolibri Design System](https://github.com/learningequality/kolibri-design-system/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — reusable, accessible design-system components for education technology.
 
 ### White paper
 
+
 - [NanoBench — a provider-neutral benchmark for evaluating AI coding agents](https://github.com/Nano-Collective/docs/pull/26)
+
+#### White paper questions
+
+- [NanoCoder issue questions](https://github.com/Nano-Collective/nanocoder/issues?q=is%3Aissue+NanoCoder)
 
 ### Speaking
 
