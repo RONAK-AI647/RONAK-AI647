@@ -27,4 +27,4 @@ I have merged 60+ pull requests across open-source repositories, including the p
 
 ### Blogs
 
-- [KubeEdge blog](https://kubeedge.io/blog/cncf-lfx-eai-benchmarking/eai-meets-kubeedge-ianvs/) — Embodied Intelligence meets KubeEdge-Ianvs: Industrial Assembly Benchmarking.
+- [KubeEdge Technical blog](https://kubeedge.io/blog/cncf-lfx-eai-benchmarking/eai-meets-kubeedge-ianvs/) — Embodied Intelligence meets KubeEdge-Ianvs: Industrial Assembly Benchmarking.
