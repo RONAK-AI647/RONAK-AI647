@@ -19,12 +19,12 @@ I have merged 60+ pull requests across open-source repositories, including the p
 
 ### Speaking
 
--  [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC) 🏛️ — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
+- [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC) 🏛️ — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
 
 ### Certificates
 
-- I am a Certified Kubernetes Administrator (CKA) <img src="https://raw.githubusercontent.com/cncf/artwork/main/other/kubernetes-certifications/cka/color/cka-color.svg" width="20" height="20" alt="CKA badge">
+- [Certified Kubernetes Administrator (CKA)](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) 🏅
 
 ### Blogs
 
-- [KubeEdge Technical blog](https://kubeedge.io/blog/cncf-lfx-eai-benchmarking/eai-meets-kubeedge-ianvs/) — Embodied Intelligence meets KubeEdge-Ianvs: Industrial Assembly Benchmarking.
+- [KubeEdge blog](https://kubeedge.io/blog/cncf-lfx-eai-benchmarking/eai-meets-kubeedge-ianvs/) — Embodied Intelligence meets KubeEdge-Ianvs: Industrial Assembly Benchmarking.
