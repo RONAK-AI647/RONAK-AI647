@@ -16,12 +16,11 @@ I have merged 60+ pull requests across open-source repositories, including the p
 
 ### White paper
 
-
-- [NanoBench — a provider-neutral benchmark for evaluating AI coding agents](https://github.com/Nano-Collective/docs/pull/26)
+- [NanoBench — a provider-neutral benchmark for evaluating AI coding agents](https://docs.nanocollective.org/collective/whitepapers/nanobench/)
 
 #### White paper questions
 
-- [NanoCoder issue questions](https://github.com/Nano-Collective/nanocoder/issues?q=is%3Aissue+NanoCoder)
+- [NanoBench Questions ](https://github.com/Nano-Collective/docs/pulls?q=is%3Apr+state%3Aclosed+author%3ARONAK-AI647)
 
 ### Speaking
 
