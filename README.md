@@ -1,28 +1,30 @@
 # Hi, I’m Ronak Raj 👋
 
-I’m an AI researcher and infrastructure engineer researching Embodied AI, Vision-Language Models, and LLM evaluation. I contribute to CNCF/KubeEdge and the wider Google open-source ecosystem, with a focus on AI systems, cloud-native infrastructure, and edge computing.
-
-I’m also a KubeCon 2026 speaker, where I presented work on integrating Vision-Language Models with decentralized edge orchestration at scale.
+I’m an AI researcher, infrastructure engineer, speaker, mentor, and patient advocate researching Embodied AI, Vision-Language Models, and LLM evaluation. I contribute to CNCF/KubeEdge and the wider Google open-source ecosystem, with a focus on AI systems and cloud-native infrastructure.
 
 ## My work
 
 I have merged 60+ pull requests across open-source repositories, including the projects below.
 
-- [Kubeflow Trainer](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — distributed AI training infrastructure, documentation, examples, and end-to-end tests.
-- [Nanocoder](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — local-first realtime voice mode for an open-source terminal coding agent.
-- [TORAX](https://github.com/google-deepmind/torax/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — JAX-based nuclear-fusion simulation, transport-model outputs, and diagnostic plotting.
-- [LangChain Google](https://github.com/langchain-ai/langchain-google/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Vertex AI, tool-calling, embeddings, vector stores, and API reliability improvements.
-- [KubeEdge IANVS](https://github.com/kubeedge/ianvs/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — embodied-intelligence benchmarking for industrial manufacturing and edge AI.
-- [KubeEdge Website](https://github.com/kubeedge/website/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — technical writing on AI benchmarking and KubeEdge-based edge deployment.
-- [Whisper AI App](https://github.com/Whisper-AI-App/app/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — developer documentation and emulator setup improvements.
+- <img src="https://github.com/kubeflow.png?size=32" width="20" height="20" alt=""> [Kubeflow Trainer](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — distributed AI training infrastructure, documentation, examples, and end-to-end tests.
+- <img src="https://github.com/Nano-Collective.png?size=32" width="20" height="20" alt=""> [Nanocoder](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — local-first realtime voice mode for an open-source terminal coding agent.
+- <img src="https://github.com/google-deepmind.png?size=32" width="20" height="20" alt=""> [Google DeepMind / TORAX](https://github.com/google-deepmind/torax/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — JAX-based nuclear-fusion simulation, transport-model outputs, and diagnostic plotting.
+- <img src="https://github.com/langchain-ai.png?size=32" width="20" height="20" alt=""> [LangChain Google](https://github.com/langchain-ai/langchain-google/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Vertex AI, tool-calling, embeddings, vector stores, and API reliability improvements.
+- <img src="https://github.com/kubeedge.png?size=32" width="20" height="20" alt=""> [KubeEdge IANVS](https://github.com/kubeedge/ianvs/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — embodied-intelligence benchmarking for industrial manufacturing and edge AI.
+- <img src="https://github.com/Whisper-AI-App.png?size=32" width="20" height="20" alt=""> [Whisper AI App](https://github.com/Whisper-AI-App/app/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — developer documentation and emulator setup improvements.
 
-## White paper
+### White paper
 
 - [NanoBench — a provider-neutral benchmark for evaluating AI coding agents](https://github.com/Nano-Collective/docs/pull/26)
 
-## Connect
+### Speaking
 
-- [GitHub](https://github.com/RONAK-AI647)
-- [LinkedIn](https://www.linkedin.com/in/ronak-raj-a221a7386/)
-- [X](https://x.com/ronakcodes01)
-- [Email](mailto:codeitronak226277@gmail.com)
+-  [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC) 🏛️ — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
+
+### Certificates
+
+- I am a Certified Kubernetes Administrator (CKA) <img src="https://raw.githubusercontent.com/cncf/artwork/main/other/kubernetes-certifications/cka/color/cka-color.svg" width="20" height="20" alt="CKA badge">
+
+### Blogs
+
+- [KubeEdge blog](https://kubeedge.io/blog/cncf-lfx-eai-benchmarking/eai-meets-kubeedge-ianvs/) — Embodied Intelligence meets KubeEdge-Ianvs: Industrial Assembly Benchmarking.
