@@ -17,11 +17,8 @@ I have merged 60+ pull requests across open-source repositories, including the p
 ### White paper
 
 - [NanoBench — a provider-neutral benchmark for evaluating AI coding agents](https://docs.nanocollective.org/collective/whitepapers/nanobench/)
-
-#### White paper questions
-
 - [NanoBench Questions ](https://github.com/Nano-Collective/docs/pulls?q=is%3Apr+state%3Aclosed+author%3ARONAK-AI647)
-
+  
 ### Speaking
 
 - [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC) 🏛️ — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
