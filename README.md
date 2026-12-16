@@ -6,7 +6,7 @@ I’m an AI researcher, infrastructure engineer, speaker, mentor, and patient ad
 
 I have merged 60+ pull requests across open-source repositories, including the projects below.
 
-- <img src="https://github.com/kubernetes-sigs.png?size=32" width="20" height="20" alt=""> [Kubernetes SIGs / Kueue](https://github.com/kubernetes-sigs/kueue/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Kubernetes-native Job Queueing and Scheduling.
+- <img src="https://github.com/kubernetes-sigs.png?size=32" width="20" height="20" alt=""> [Kubernetes SIGs / Kueue](https://github.com/kubernetes-sigs/kueue/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Kubernetes-native job queueing and scheduling, with quota management and fair resource sharing for batch, AI/ML, and HPC workloads
 - <img src="https://github.com/kubeflow.png?size=32" width="20" height="20" alt=""> [Kubeflow Trainer](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — distributed AI training infrastructure, documentation, examples, and end-to-end tests.
 - <img src="https://github.com/Nano-Collective.png?size=32" width="20" height="20" alt=""> [Nanocoder](https://github.com/Nano-Collective/nanocoder/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — local-first realtime voice mode for an open-source terminal coding agent.
 - <img src="https://github.com/google-deepmind.png?size=32" width="20" height="20" alt=""> [Google DeepMind / TORAX](https://github.com/google-deepmind/torax/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — JAX-based nuclear-fusion simulation, transport-model outputs, and diagnostic plotting.
