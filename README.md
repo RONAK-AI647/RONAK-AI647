@@ -4,7 +4,7 @@ I’m an AI researcher, infrastructure engineer, speaker, mentor, and patient ad
 
 ## My work
 
-I have merged 60+ pull requests across open-source repositories, including the projects below.
+I have merged 60+ pull requests across open-source repositories, here are the major ones:
 
 - <img src="https://github.com/kubernetes-sigs.png?size=32" width="20" height="20" alt=""> [Kubernetes SIGs / Kueue](https://github.com/kubernetes-sigs/kueue/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — Kubernetes-native job queueing with quota management for batch, AI/ML, and HPC workloads.
 - <img src="https://github.com/kubeflow.png?size=32" width="20" height="20" alt=""> [Kubeflow Trainer](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3ARONAK-AI647+is%3Amerged) — distributed AI training infrastructure, documentation, examples, and end-to-end tests.
