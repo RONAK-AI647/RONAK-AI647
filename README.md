@@ -22,11 +22,11 @@ I have merged 60+ pull requests across open-source repositories, here are the ma
   
 ### Speaking
 
-- [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC) 🏛️ — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
+- [Speaker at KubeCon Mumbai](https://youtu.be/QVLSsem0naA?si=t25IhpRIcGfnzaNC)  — KubeEdge DeepDive: Extending Kubernetes to the Edge With Real-World Industry Use Case.
 
 ### Certificates
 
-- [Certified Kubernetes Administrator (CKA)](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) 🏅
+- [Certified Kubernetes Administrator (CKA)](https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/) 
 
 ### Blogs
 
