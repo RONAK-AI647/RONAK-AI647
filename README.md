@@ -1,6 +1,6 @@
 # Hi, I’m Ronak Raj 👋
 
-I’m an AI researcher, infrastructure engineer, speaker, mentor, and patient advocate researching Embodied AI, Vision-Language Models, and LLM evaluation. I contribute to CNCF/KubeEdge and the wider Google open-source ecosystem, with a focus on AI systems and cloud-native infrastructure.
+I’m an AI researcher, infrastructure engineer, speaker, mentor, and patient advocate researching Embodied AI, Vision-Language Models, and LLM evaluation. I contribute to CNCF ecosystem and the wider Google open-source ecosystem, with a focus on AI systems and cloud-native infrastructure.
 
 ## My work
 
